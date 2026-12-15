@@ -4,7 +4,7 @@ A task manager built with HTML, CSS and vanilla JavaScript. Tasks can be added, 
 
 Built for InternCircle, Fullstack Web Development, Project 2.
 
-**Live app:** [add your GitHub Pages link here]
+Live app: "https://vinaypurud.github.io/TO-DO-LIST/"
 
 ## Features
 
@@ -38,7 +38,7 @@ todo-app/
 
 1. Clone the repository:
    ```
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/vinaypurud/TO-DO-LIST.git
    ```
 2. Open the folder in VS Code.
 3. Right-click `index.html` and choose **Open with Live Server**, or just open `index.html` in your browser.
